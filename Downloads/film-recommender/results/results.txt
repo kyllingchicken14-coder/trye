@@ -1,0 +1,21 @@
+Validation RMSE, film-mean baseline: 1.0293
+d    lambda  validation RMSE
+2    1       0.9357
+2    5       0.9472
+2    10      0.9807
+2    20      1.0650
+5    1       0.9857
+5    5       0.9494
+5    10      0.9703
+5    20      1.0543
+10   1       1.0462
+10   5       0.9723
+10   10      0.9773
+10   20      1.0527
+Chosen on validation: d=2, lambda=1
+
+Test RMSE by number of training ratings the film has
+films           pairs  baseline      ALS
+All             20000    1.0334   0.9365
+Few (<= 20)      1597    1.2485   1.0800
+Many (> 20)     18403    1.0126   0.9230
